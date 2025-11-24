@@ -1,0 +1,14 @@
+
+# Netlify configuration for a static PWA
+[build]
+  publish = "."
+
+[[headers]]
+  for = "/service-worker.js"
+  [headers.values]
+    cache-control = "no-cache"
+
+[[redirects]]
+  from = "/"
+  to = "/index.html"
+  status = 200
